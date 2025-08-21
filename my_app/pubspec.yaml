@@ -1,0 +1,83 @@
+name: flutter_application_1
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Firebase Core (อัปเดตเวอร์ชัน)
+  firebase_core: ^4.0.0
+  firebase_auth: ^6.0.1
+  cloud_firestore: ^6.0.0
+  firebase_storage: ^13.0.0
+  google_sign_in: ^7.1.1
+
+  # Music player
+  audioplayers: ^6.5.0
+
+  # File picker and image picker
+  file_picker: ^10.3.2
+  image_picker: ^1.1.1
+
+  # JS interop (if using on the web)
+  js: ^0.7.2
+
+  # Local data storage
+  shared_preferences: ^2.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/logo1.png
+    - assets/images/unnamed.png
+    - assets/images/youtube_logo.png
+    - assets/images/a2.jpg
+    - assets/images/a3.jpg
+    - assets/images/a4.jpg
+    - assets/images/a5.jpg
+    - assets/images/a6.jpg
+    - assets/images/a7.jpg
+    - assets/images/a8.jpg
+    - assets/images/a9.jpg
+    - assets/images/a10.jpg
+    - assets/images/a11.jpg
+    - assets/images/a12.jpeg
+    - assets/images/a13.jpg
+    - assets/images/a14.jpg
+    - assets/images/a15.jpeg
+    - assets/images/a16.jpg
+    - assets/audio/lao_duang_duean_rong.mp3
+    - assets/audio/lung_khee_mao.mp3
+    - assets/audio/gon_tai_big_ass.mp3
+    - assets/audio/jai_rak_sachat.mp3
+    - assets/audio/jan_thailand_joe.mp3
+    - assets/audio/kid_teung_silly_fools.mp3
+    - assets/audio/niwo_ploy_pai_tam_lom_loe.mp3
+    - assets/audio/pleng_namta_sangtai.mp3
+    - assets/audio/rudu_ron_paradox.mp3
+    - assets/audio/sib_mon_saran.mp3
+    - assets/audio/tan_kam_nan_danai.mp3
+    - assets/audio/ther_mod_jai_golf.mp3
+    - assets/audio/thong_chai_mac_ontai.mp3
+    - assets/audio/ton_noy_dai_mai_ter_uht.mp3
+    - assets/audio/wai_jai_laanna.mp3
+    - assets/audio/yak_mong_ong.mp3
+    - assets/audio/ther_yang_me_chun_y_not_7.mp3
+    - assets/audio/Yiruma - River Flows in You.mp3
+    - assets/audio/Yiruma - Kiss the Rain.mp3
+    - assets/audio/Yiruma - May Be.mp3
+    - assets/audio/Yiruma - Reminiscent.mp3
+    - assets/audio/Yiruma - Loanna.mp3
